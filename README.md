@@ -5,6 +5,7 @@ A searchable cheat sheet for Ornn in the top lane against 68 champions: rune pag
 Open `index.html` in any browser, or visit https://murad-malik.github.io/Ornn-Runes-Builds/. It is a single self-contained file, with no build step or server.
 
 - Search by champion, item or rune; press `/` to jump to the search box.
+- Each matchup has a difficulty tier, from Ban (toughest) to Free (easiest); filter or sort by it.
 - Filter by rune page or champion class.
 - Link to a matchup with `#vs-<champion>`, e.g. `#vs-darius`.
 
